@@ -1,0 +1,227 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: SmartDesktopPet serverless backend
+Globals:
+  Function:
+    Runtime: nodejs22.x
+    Timeout: 30
+    MemorySize: 256
+    Architectures:
+    - arm64
+    Environment:
+      Variables:
+        PET_STATE_TABLE:
+          Ref: PetStateTable
+        PET_ASSET_BUCKET:
+          Ref: PetAssetBucket
+        GEMINI_MODEL_ID: gemini-2.5-flash
+        GEMINI_API_KEY_SECRET_NAME:
+          Ref: GeminiApiKeySecret
+        SMART_PET_API_KEY_SECRET_NAME:
+          Ref: SmartPetApiKeySecret
+Resources:
+  SmartPetApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: prod
+      CorsConfiguration:
+        AllowMethods:
+        - GET
+        - POST
+        - OPTIONS
+        AllowHeaders:
+        - Authorization
+        - Content-Type
+        AllowOrigins:
+        - '*'
+  SmartPetUserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: smart-desktop-pet-users
+      AutoVerifiedAttributes:
+      - email
+      UsernameAttributes:
+      - email
+  SmartPetUserPoolClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      ClientName: smart-desktop-pet-desktop-client
+      UserPoolId:
+        Ref: SmartPetUserPool
+      GenerateSecret: false
+      ExplicitAuthFlows:
+      - ALLOW_USER_PASSWORD_AUTH
+      - ALLOW_REFRESH_TOKEN_AUTH
+  PetStateTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: smart-desktop-pet-state
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+      - AttributeName: userId
+        AttributeType: S
+      - AttributeName: itemKey
+        AttributeType: S
+      KeySchema:
+      - AttributeName: userId
+        KeyType: HASH
+      - AttributeName: itemKey
+        KeyType: RANGE
+  PetAssetBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+        - ServerSideEncryptionByDefault:
+            SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      LifecycleConfiguration:
+        Rules:
+        - Id: DeleteTemporaryScreenshots
+          Status: Enabled
+          Prefix: screenshots/
+          ExpirationInDays: 7
+  GeminiApiKeySecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: smart-desktop-pet/gemini-api-key
+      Description: Google Gemini API key for SmartDesktopPet backend
+      SecretString: '{"GEMINI_API_KEY":"replace-me-after-deploy"}'
+  SmartPetApiKeySecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: smart-desktop-pet/api-key
+      Description: Development API key for SmartDesktopPet desktop client
+      GenerateSecretString:
+        SecretStringTemplate: '{}'
+        GenerateStringKey: SMART_PET_API_KEY
+        PasswordLength: 32
+        ExcludePunctuation: true
+  ChatFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: chat.handler
+      CodeUri: ChatFunction
+      Policies:
+      - DynamoDBCrudPolicy:
+          TableName:
+            Ref: PetStateTable
+      - S3CrudPolicy:
+          BucketName:
+            Ref: PetAssetBucket
+      - Statement:
+        - Effect: Allow
+          Action:
+          - secretsmanager:GetSecretValue
+          Resource:
+          - Ref: GeminiApiKeySecret
+          - Ref: SmartPetApiKeySecret
+      Events:
+        Chat:
+          Type: HttpApi
+          Properties:
+            ApiId:
+              Ref: SmartPetApi
+            Path: /chat
+            Method: POST
+    Metadata:
+      SamResourceId: ChatFunction
+  StateFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: state.handler
+      CodeUri: StateFunction
+      Policies:
+      - DynamoDBCrudPolicy:
+          TableName:
+            Ref: PetStateTable
+      - Statement:
+        - Effect: Allow
+          Action:
+          - secretsmanager:GetSecretValue
+          Resource:
+            Ref: SmartPetApiKeySecret
+      Events:
+        GetState:
+          Type: HttpApi
+          Properties:
+            ApiId:
+              Ref: SmartPetApi
+            Path: /state
+            Method: GET
+        SaveState:
+          Type: HttpApi
+          Properties:
+            ApiId:
+              Ref: SmartPetApi
+            Path: /state
+            Method: POST
+    Metadata:
+      SamResourceId: StateFunction
+  UploadFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: upload.handler
+      CodeUri: UploadFunction
+      Policies:
+      - S3CrudPolicy:
+          BucketName:
+            Ref: PetAssetBucket
+      - Statement:
+        - Effect: Allow
+          Action:
+          - secretsmanager:GetSecretValue
+          Resource:
+            Ref: SmartPetApiKeySecret
+      Events:
+        CreateUpload:
+          Type: HttpApi
+          Properties:
+            ApiId:
+              Ref: SmartPetApi
+            Path: /uploads
+            Method: POST
+    Metadata:
+      SamResourceId: UploadFunction
+  ChatFunctionLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName:
+        Fn::Sub: /aws/lambda/${ChatFunction}
+      RetentionInDays: 14
+  StateFunctionLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName:
+        Fn::Sub: /aws/lambda/${StateFunction}
+      RetentionInDays: 14
+  UploadFunctionLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName:
+        Fn::Sub: /aws/lambda/${UploadFunction}
+      RetentionInDays: 14
+Outputs:
+  ApiUrl:
+    Description: SmartDesktopPet API URL
+    Value:
+      Fn::Sub: https://${SmartPetApi}.execute-api.${AWS::Region}.amazonaws.com/prod
+  UserPoolId:
+    Value:
+      Ref: SmartPetUserPool
+  UserPoolClientId:
+    Value:
+      Ref: SmartPetUserPoolClient
+  AssetBucketName:
+    Value:
+      Ref: PetAssetBucket
+  GeminiApiKeySecretName:
+    Value:
+      Ref: GeminiApiKeySecret
+  SmartPetApiKeySecretName:
+    Value:
+      Ref: SmartPetApiKeySecret

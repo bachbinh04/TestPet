@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\architecture.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\architecture.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\models\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\models\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\services\\screenshotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\services\\screenshotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\services\\petmovementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\services\\petmovementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\services\\localpetassistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\services\\localpetassistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\chatwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\chatwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\settingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\settingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|c:\\users\\binhl\\desktop\\test\\smartdesktoppet\\smartdesktoppet\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35AB28C3-3080-B551-3ADD-01E2635833E6}|SmartDesktopPet\\SmartDesktopPet.csproj|solutionrelative:smartdesktoppet\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1458407765:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:60072754:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ARCHITECTURE.md",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\ARCHITECTURE.md",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\ARCHITECTURE.md",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\ARCHITECTURE.md",
+              "RelativeToolTip": "SmartDesktopPet\\ARCHITECTURE.md",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-25T06:30:24.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScreenshotService.cs",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Services\\ScreenshotService.cs",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\Services\\ScreenshotService.cs",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Services\\ScreenshotService.cs",
+              "RelativeToolTip": "SmartDesktopPet\\Services\\ScreenshotService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:49:17.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PetMovementController.cs",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Services\\PetMovementController.cs",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\Services\\PetMovementController.cs",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Services\\PetMovementController.cs",
+              "RelativeToolTip": "SmartDesktopPet\\Services\\PetMovementController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:49:13.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LocalPetAssistant.cs",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Services\\LocalPetAssistant.cs",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\Services\\LocalPetAssistant.cs",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Services\\LocalPetAssistant.cs",
+              "RelativeToolTip": "SmartDesktopPet\\Services\\LocalPetAssistant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:49:05.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\ChatWindow.xaml",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\ChatWindow.xaml",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\ChatWindow.xaml",
+              "RelativeToolTip": "SmartDesktopPet\\ChatWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T03:48:45.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SettingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\SettingsWindow.xaml",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\SettingsWindow.xaml",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\SettingsWindow.xaml",
+              "RelativeToolTip": "SmartDesktopPet\\SettingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T03:48:35.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Models\\AppSettings.cs",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\Models\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\Models\\AppSettings.cs",
+              "RelativeToolTip": "SmartDesktopPet\\Models\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:47:31.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\App.xaml",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\App.xaml",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\App.xaml",
+              "RelativeToolTip": "SmartDesktopPet\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T02:51:53.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\MainWindow.xaml",
+              "RelativeToolTip": "SmartDesktopPet\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T02:48:49.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SmartDesktopPet\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\binhl\\Desktop\\Test\\SmartDesktopPet\\SmartDesktopPet\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SmartDesktopPet\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:48:48.617Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<Window x:Class="SmartDesktopPet.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cài đặt Smart Pet"
+        Height="360"
+        Width="420"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <CheckBox x:Name="AutoMoveCheckBox"
+                      Content="Pet tự di chuyển ngẫu nhiên"
+                      Margin="0,0,0,12"/>
+            <CheckBox x:Name="ProactiveMessagesCheckBox"
+                      Content="Pet chủ động nói chuyện"
+                      Margin="0,0,0,12"/>
+            <CheckBox x:Name="TopmostCheckBox"
+                      Content="Luôn hiện trên cùng"
+                      Margin="0,0,0,18"/>
+
+            <TextBlock Text="Kích thước pet"/>
+            <Slider x:Name="PetSizeSlider"
+                    Minimum="96"
+                    Maximum="260"
+                    TickFrequency="4"
+                    Margin="0,4,0,14"/>
+
+            <TextBlock Text="Thời gian di chuyển"/>
+            <Slider x:Name="MovementSecondsSlider"
+                    Minimum="0.5"
+                    Maximum="6"
+                    TickFrequency="0.5"
+                    Margin="0,4,0,14"/>
+
+            <TextBlock Text="Khoảng cách mỗi lần pet tự di chuyển"/>
+            <Slider x:Name="MoveIntervalSlider"
+                    Minimum="3"
+                    Maximum="30"
+                    TickFrequency="1"
+                    Margin="0,4,0,14"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right">
+            <Button Content="Hủy"
+                    Width="80"
+                    Margin="0,0,8,0"
+                    Click="CancelButton_Click"/>
+            <Button Content="Lưu"
+                    Width="80"
+                    Click="SaveButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
